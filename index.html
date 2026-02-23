@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Te amo</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="decoracion">♥ ✿ ♥ ✿ ♥ ✿ ♥ ✿ ♥ ✿ ♥</div>
+
+<section id="inicio" class="pantalla activa">
+
+    <h1 class="titulo-inicio">
+        For Oliver
+    </h1>
+
+    <div class="bloque-goku">
+        <img src="goku.jpg" class="imagen-goku">
+
+        <button onclick="irCuestionario()" class="boton-grande">
+            continuar
+        </button>
+    </div>
+
+</section>
+
+<section id="cuestionario" class="pantalla">
+
+    <img src="manos.jpg" class="imagen-media">
+
+    <form id="formulario"></form>
+
+        <div class="pregunta" data-correcta="Liam">
+            <p>1. ¿Quien es tu amante?</p>
+            <label><input type="radio" name="p1" value="Furina"> Furina</label>
+            <label><input type="radio" name="p1" value="Liam"> Liam</label>
+            <label><input type="radio" name="p1" value="Francisco"> Francisco</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="SIIIIIIIIIIII REE">
+            <p>2. ¿Meneeas la colita?</p>
+            <label><input type="radio" name="p2" value="No."> No.</label>
+            <label><input type="radio" name="p2" value="Si"> Si</label>
+            <label><input type="radio" name="p2" value="SIIIIIIIIIIII REE"> SIIIIIIIIIIII REE</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="SII SON MIS IJOS">
+            <p>3. ¿Vas a aceptar a las 4 wawas en el tim?</p>
+            <label><input type="radio" name="p3" value="SII SON MIS IJOS"> SII SON MIS IJOS</label>
+            <label><input type="radio" name="p3" value="No"> No</label>
+            <label><input type="radio" name="p3" value="Nunca"> Nunca</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="comelo come come lo">
+            <p>4. ¿El mejor chef de robox?</p>
+            <label><input type="radio" name="p4" value="comelo come come lo"> comelo come come lo</label>
+            <label><input type="radio" name="p4" value="Tu amante es Francisco"> Tu amante es Francisco</label>
+            <label><input type="radio" name="p4" value="oc"> oc</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="si perdon">
+            <p>5. ¿intentaste mentir en alguna pregunta?</p>
+            <label><input type="radio" name="p5" value="nooo."> nooo.</label>
+            <label><input type="radio" name="p5" value="no"> no</label>
+            <label><input type="radio" name="p5" value="si perdon"> si perdon</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="nub y tonto">
+            <p>6. ¿eres nub?</p>
+            <label><input type="radio" name="p6" value="no, bien pro"> no, bien pro</label>
+            <label><input type="radio" name="p6" value="nub y tonto"> nub y tonto</label>
+            <label><input type="radio" name="p6" value="si"> si</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="si, lo amo">
+            <p>7. ¿te besas con liam?</p>
+            <label><input type="radio" name="p7" value="liam puto"> liam puto</label>
+            <label><input type="radio" name="p7" value="ok nunca"> ok nunca</label>
+            <label><input type="radio" name="p7" value="si, lo amo"> si, lo amo</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="es fokin dios">
+            <p>8. ¿Jax es el mejor fokin personaje de Digitsl circus?</p>
+            <label><input type="radio" name="p8" value="es fokin dios"> es fokin dios</label>
+            <label><input type="radio" name="p8" value="gangle es mejor"> gangle es mejor</label>
+            <label><input type="radio" name="p8" value="si"> si</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="ana puta">
+            <p>9. ¿bete ana?</p>
+            <label><input type="radio" name="p9" value="bete ana."> bete ana.</label>
+            <label><input type="radio" name="p9" value="ana puta"> ana puta</label>
+            <label><input type="radio" name="p9" value="se suponia q eras mi hermana!!!!"> se suponia q eras mi hermana!!!!</label>
+            <div class="error"></div>
+        </div>
+
+        <div class="pregunta" data-correcta="vos me amas mas">
+            <p>10. ¿quien ama mas a quien?</p>
+            <label><input type="radio" name="p10" value="yo t amo mas"> yo t amo mas</label>
+            <label><input type="radio" name="p10" value="vos me amas mas"> vos me amas mas</label>
+            <label><input type="radio" name="p10" value="igual"> igual</label>
+            <div class="error"></div>
+        </div>
+
+             <button type="button" onclick="validar()" class="boton-grande">
+            Ver...
+        </button>
+
+    </form>
+</section>
+
+<section id="carta" class="pantalla">
+
+    <div class="final-centro">
+        <img src="pareja.jpg" class="imagen-media">
+
+        <audio controls>
+            <source src="Amar Como Tú - Steven Universe (Letra)..mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="cuadro-carta">
+        <p>
+        Te amo,
+        te lo he dicho tantas veces que siento que parece menos pero,
+        te amo mucho y cada te am es gigante, cada uno de los que te he dicho.
+        Te convertiste en la primera persona a la que le cuento todo y mas,
+        te convertiste en la persona que solo hablar un rato o algo ya hace que el dia sea especial,
+        en la persona en la que no tengo miedo de decir como me siento.
+        Por eso, tambien por tu humor, tus plabras cariñosas y tu directamente,
+        por eso y mas es que te amo,
+        amo hablar, jugar, ver series y todo lo demas si es contigo
+        eres mejor que me pasoy estoy muy feliz de que casi cumplimos 2 meses, 
+        porque realmente nunca imagine que iba a tener una relacion tan linda como vos,
+        realmente, aunque suene raro, nunca paro de hablarde vos con cada persona que puedo,
+        hablar de lo feliz que estoy cuando hago algo contigo,
+        de lo feliz que estoy de tan solo estar a tu lado
+        (tengo hambre y carlo no se va)
+        sobretodo, no puedo sacarte de mi cabeza, siempre te veo en alguna parte,
+        en un color, un personaje, un objeto, ect.
+        te amo, todo de ti.
+        Incluso amo todo esos momentos de broma, con los ijos del tim, Francisco o Liam,
+        amo que siemprede una forma o otra estes ahi,
+        (por si no t diste cuenta, no se poner tildes en la compu)
+        Te amo, 
+        Ahora y siempre, gracias por ser vos.
+        </p>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<body>
+
+<div class="corazones"></div>  <!-- CORAZONES FLOTANDO -->
+
+<div class="decoracion">♥ ✿ ♥ ✿ ♥ ✿ ♥ ✿ ♥ ✿ ♥</div>
+
+<section id="inicio" class="pantalla activa">
+    ...
+</section>
+
+<section id="cuestionario" class="pantalla">
+    ...
+</section>
+
+<section id="carta" class="pantalla">
+    ...
+</section>
+
+<script src="script.js"></script>
+</body>
